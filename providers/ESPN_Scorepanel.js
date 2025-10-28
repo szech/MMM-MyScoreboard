@@ -514,6 +514,7 @@ module.exports = {
     'SIX_NATIONS': 'Six Nations',
     'THE_RUGBY_CHAMPIONSHIP': 'The Rugby Championship',
     'EUROPEAN_RUGBY_CHAMPIONS_CUP': 'European Rugby Champions Cup',
+    'EUROPEAN_RUGBY_CHALLENGE_CUP': 'European Rugby Challenge Cup',
     'UNITED_RUGBY_CHAMPIONSHIP': 'United Rugby Championship',
     'SUPER_RUGBY_PACIFIC': 'Super Rugby Pacific',
     'OLYMPIC_MENS_7S': 'Olympic Men\'s 7s',

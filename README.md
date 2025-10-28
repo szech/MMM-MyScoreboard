@@ -337,6 +337,7 @@ Currently this module supports the following leagues.  Use the bold uppercase sh
 * `SIX_NATIONS`
 * `THE_RUGBY_CHAMPIONSHIP`
 * `EUROPEAN_RUGBY_CHAMPIONS_CUP`
+* `EUROPEAN_RUGBY_CHALLENGE_CUP`
 * `UNITED_RUGBY_CHAMPIONSHIP`
 * `SUPER_RUGBY_PACIFIC`
 * `OLYMPIC_MENS_7S`
